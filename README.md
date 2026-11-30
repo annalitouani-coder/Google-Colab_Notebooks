@@ -1,6 +1,11 @@
 # Google-Colab_Notebooks
 A Collection of Google Colab Notebooks for scripts & projects
 
+### Special
+| Notebooks | Info
+| --- | --- |
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/annalitouani-coder/Google-Colab_Notebooks/blob/main/wan2_2/Wan22_Lightx2v_clean.ipynb])  | Wan custom
+
 ### Latest Notebooks
 | Notebooks | Info
 | --- | --- |
