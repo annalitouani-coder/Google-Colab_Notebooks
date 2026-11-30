@@ -2,9 +2,9 @@
 A Collection of Google Colab Notebooks for scripts & projects
 
 ### Special
-| Notebooks | Info
+| Notebooks | Info |
 | --- | --- |
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/annalitouani-coder/Google-Colab_Notebooks/blob/main/wan2_2/Wan22_Lightx2v_clean.ipynb])  | Wan custom
+| [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/annalitouani-coder/Google-Colab_Notebooks/blob/main/wan2_2/Wan22_Lightx2v_clean.ipynb) | Wan 2.2 image-to-video with LightX2V (ComfyUI, GGUF, T4-friendly) |
 
 ### Latest Notebooks
 | Notebooks | Info
